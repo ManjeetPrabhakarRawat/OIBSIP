@@ -11,9 +11,9 @@ It includes pizza discovery, product search, category filtering, shopping cart, 
 
 # 🌐 Live Demo
 
-🚀 Live Application: Coming Soon
+🚀 Live Application: [CRUSTORA – Pizza Delivery Platform](https://crustora.onrender.com/)
 
-🔗 GitHub Repository: Coming Soon
+🔗 GitHub Repository: [View Source Code](https://github.com/ManjeetPrabhakarRawat/OIBSIP)
 
 ---
 
@@ -897,6 +897,7 @@ The Razorpay backend routes provide an integration foundation. Complete payment 
 
 **Manjeet Prabhakar Rawat**
 
+**Live Website:** [CRUSTORA – Pizza Delivery Platform](https://crustora.onrender.com/)
 GitHub: [ManjeetPrabhakarRawat](https://github.com/ManjeetPrabhakarRawat)
 
 ---
